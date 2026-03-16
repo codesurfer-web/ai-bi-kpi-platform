@@ -1,0 +1,37 @@
+# ============================================================
+# AI Business Intelligence & KPI Monitoring Platform
+# Python Dependencies
+# ============================================================
+
+# ── LangChain / LangGraph ────────────────────────────────────
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-groq>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# ── LLM Provider ─────────────────────────────────────────────
+groq>=0.11.0
+
+# ── Vector Store ─────────────────────────────────────────────
+faiss-cpu>=1.8.0
+
+# ── UI / Dashboard ───────────────────────────────────────────
+gradio>=4.44.0
+
+# ── Data Processing ──────────────────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
+openpyxl>=3.1.0          # Excel file support
+
+# ── Machine Learning ─────────────────────────────────────────
+scikit-learn>=1.5.0
+
+# ── Visualization ────────────────────────────────────────────
+plotly>=5.23.0
+
+# ── Web / API ─────────────────────────────────────────────────
+requests>=2.32.0
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv>=1.0.0
